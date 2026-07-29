@@ -1,0 +1,19 @@
+SECURE FILE ENCRYPTION TOOL — SAMPLE FILE
+==========================================
+
+This is a sample text file used to test the AES-256 encryption tool.
+
+Personal Details (Sensitive):
+  Name     : Shaik Abdul Rajak
+  College  : VVIT — B.Tech ECE
+  Project  : Secure File Encryption Tool (Advanced Level)
+
+Confidential Notes:
+  • AES-256 encryption is used by banks, governments, and militaries.
+  • The key is derived from your password using PBKDF2-HMAC-SHA256.
+  • Salt and IV are unique per file — same password gives different output.
+  • No password is ever stored — only the encrypted bytes are saved.
+
+If you can read this after decryption, the tool is working correctly!
+
+END OF SAMPLE FILE

@@ -1,0 +1,7 @@
+2026-07-29 01:47:29  [INFO]  Encrypted: sample.txt → /home/claude/secure_encryption_tool/encrypted/sample.txt.enc
+2026-07-29 01:47:30  [INFO]  Decrypted: /home/claude/secure_encryption_tool/encrypted/sample.txt.enc → /home/claude/secure_encryption_tool/decrypted/sample.txt
+2026-07-29 01:47:30  [WARNING]  Wrong password or corrupted file: /home/claude/secure_encryption_tool/encrypted/sample.txt.enc
+2026-07-29 01:47:30  [ERROR]  Decrypt failed — file not found: nonexistent.enc
+2026-07-29 01:47:30  [WARNING]  Wrong password or corrupted file: encrypted/corrupted.enc
+2026-07-29 01:47:30  [INFO]  Encrypted: test_image.bin → /home/claude/secure_encryption_tool/encrypted/test_image.bin.enc
+2026-07-29 01:47:30  [INFO]  Decrypted: /home/claude/secure_encryption_tool/encrypted/test_image.bin.enc → /home/claude/secure_encryption_tool/decrypted/test_image.bin
